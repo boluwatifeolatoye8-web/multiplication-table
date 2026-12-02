@@ -23,14 +23,16 @@
 
         .app {
             width: 100%;
+            min-width: 0;
+            max-width: 100%;
             overflow-x: auto;
             padding: 0 0 20px;
         }
 
         h2 {
-            margin: 0 0 16px;
+            margin: 0 0 12px;
             text-align: center;
-            font-size: 2rem;
+            font-size: 1.5rem;
             letter-spacing: 0.5px;
             text-transform: capitalize;
             color: #ffffff;
@@ -38,26 +40,27 @@
 
         #display {
             display: grid;
-            grid-template-columns: repeat(15, 112px);
-            grid-template-rows: repeat(15, 36px);
+            grid-template-columns: repeat(15, 88px);
+            grid-template-rows: repeat(15, 30px);
             grid-auto-flow: column;
-            gap: 4px 8px;
+            gap: 3px 5px;
             width: max-content;
-            margin: 0 auto;
+            margin: 0;
         }
 
         #display p {
             margin: 0;
-            height: 36px;
-            padding: 7px 6px;
+            height: 30px;
+            padding: 5px 2px;
             border: 1px solid #7a52a1;
-            border-radius: 10px;
+            border-radius: 7px;
             background: linear-gradient(135deg, #102a5c, #5b3180);
             color: #ffffff;
-            box-shadow: 0 6px 16px rgba(7, 26, 61, 0.28);
+            box-shadow: 0 3px 8px rgba(7, 26, 61, 0.28);
             text-align: center;
-            font-size: 0.85rem;
+            font-size: 0.68rem;
             font-weight: 600;
+            white-space: nowrap;
         }
 
         #display p:hover {
@@ -72,12 +75,12 @@
             }
 
             h2 {
-                font-size: 1.5rem;
+                font-size: 1.25rem;
             }
 
             #display p {
-                padding: 10px 6px;
-                font-size: 0.92rem;
+                padding: 5px 2px;
+                font-size: 0.62rem;
             }
         }
     </style>
