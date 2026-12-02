@@ -25,7 +25,6 @@
             width: 100%;
             min-width: 0;
             max-width: 100%;
-            overflow-x: auto;
             padding: 0 0 20px;
         }
 
@@ -40,18 +39,19 @@
 
         #display {
             display: grid;
-            grid-template-columns: repeat(15, 88px);
-            grid-template-rows: repeat(15, 30px);
+            grid-template-columns: repeat(15, minmax(0, 1fr));
+            grid-template-rows: repeat(15, minmax(30px, auto));
             grid-auto-flow: column;
-            gap: 3px 5px;
-            width: max-content;
+            gap: 3px;
+            width: 100%;
             margin: 0;
         }
 
         #display p {
             margin: 0;
-            height: 30px;
-            padding: 5px 2px;
+            min-width: 0;
+            min-height: 30px;
+            padding: 4px 1px;
             border: 1px solid #7a52a1;
             border-radius: 7px;
             background: linear-gradient(135deg, #102a5c, #5b3180);
@@ -60,7 +60,8 @@
             text-align: center;
             font-size: 0.68rem;
             font-weight: 600;
-            white-space: nowrap;
+            overflow-wrap: anywhere;
+            line-height: 1.15;
         }
 
         #display p:hover {
@@ -79,8 +80,8 @@
             }
 
             #display p {
-                padding: 5px 2px;
-                font-size: 0.62rem;
+                padding: 4px 1px;
+                font-size: 0.45rem;
             }
         }
     </style>
